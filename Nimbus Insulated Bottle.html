@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nimbus Insulated Bottle</title>
+<meta name="claude:search" content="Single product page for the Nimbus insulated steel water bottle. Shows a product image, price, size options, pros and cons, a reviews section where visitors can post a star rating and comment, accepted payment methods and contact details. Looks like a simple online shop product listing.">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--text:#1d1d1b;--muted:#6b6a64;--accent:#0f766e;--accent-t:#fff;--line:#e4e2da;--good:#15803d;--bad:#b91c1c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--card:#1e1e1c;--text:#f1f0ea;--muted:#a4a299;--accent:#2dd4bf;--accent-t:#06201d;--line:#34332f;--good:#4ade80;--bad:#f87171;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141413;--card:#1e1e1c;--text:#f1f0ea;--muted:#a4a299;--accent:#2dd4bf;--accent-t:#06201d;--line:#34332f;--good:#4ade80;--bad:#f87171;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin-bottom:14px}
+nav a{color:var(--accent);text-decoration:none;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}
+.hero{border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#cdeae6,#e9f5f3);display:flex;justify-content:center;padding:24px;border:1px solid var(--line)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:linear-gradient(160deg,#17332f,#10201e)}}
+.hero svg{max-width:100%;height:300px}
+h1{font-size:28px;margin:18px 0 4px}
+h2{font-size:20px;margin:0 0 12px}
+.price{font-size:30px;font-weight:700;color:var(--accent)}
+.old{color:var(--muted);text-decoration:line-through;font-size:18px;margin-left:8px;font-weight:400}
+.muted{color:var(--muted)}
+.sizes{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.sizes button{padding:10px 16px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--text);font:inherit;cursor:pointer}
+.sizes button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--accent-t);font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:560px){.cols{grid-template-columns:1fr}}
+ul{margin:0;padding-left:20px}
+li{margin:4px 0}
+.pros h3{color:var(--good)}.cons h3{color:var(--bad)}
+h3{margin:0 0 6px;font-size:16px}
+.stars{color:#f59e0b;letter-spacing:2px}
+.review{border-top:1px solid var(--line);padding:12px 0}
+.review:first-child{border-top:0}
+.review b{display:block}
+form{display:grid;gap:10px;margin-top:14px}
+input,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+.rate{display:flex;gap:4px}
+.rate button{background:none;border:0;font-size:28px;cursor:pointer;color:var(--line);padding:0 2px}
+.rate button.on{color:#f59e0b}
+.btn{padding:12px 18px;border-radius:12px;border:0;background:var(--accent);color:var(--accent-t);font:inherit;font-weight:700;cursor:pointer}
+.pay{display:flex;flex-wrap:wrap;gap:10px}
+.pay span{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+a{color:var(--accent)}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#details">Details</a><a href="#reviews">Reviews</a><a href="#payment">Payment</a><a href="#contact">Contact</a></nav>
+
+<div class="hero">
+<svg viewBox="0 0 200 320" role="img" aria-label="Nimbus insulated bottle">
+<rect x="70" y="14" width="60" height="30" rx="8" fill="#134e4a"/>
+<rect x="60" y="40" width="80" height="14" rx="5" fill="#0f766e"/>
+<rect x="52" y="54" width="96" height="250" rx="26" fill="#14b8a6"/>
+<rect x="60" y="64" width="14" height="226" rx="7" fill="#fff" opacity=".28"/>
+<rect x="52" y="150" width="96" height="46" fill="#0f766e" opacity=".9"/>
+<text x="100" y="180" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#fff">NIMBUS</text>
+<ellipse cx="100" cy="308" rx="52" ry="6" fill="#000" opacity=".12"/>
+</svg>
+</div>
+
+<section id="details">
+<h1>Nimbus Insulated Bottle</h1>
+<div><span class="stars" id="topStars"></span> <span class="muted" id="topCount"></span></div>
+<div style="margin:8px 0"><span class="price" id="price">$29.00</span><span class="old" id="old">$39.00</span></div>
+<p class="muted">Double-wall stainless steel keeps drinks cold for 24 hours or hot for 12. Leak-proof lid, fits most cup holders.</p>
+
+<div class="card">
+<h2>Size</h2>
+<div class="sizes" id="sizes"></div>
+<p class="muted" id="sizeInfo"></p>
+</div>
+
+<div class="cols">
+<div class="card pros"><h3>Pros</h3><ul>
+<li>Keeps drinks cold for 24 hours</li>
+<li>Durable, dent-resistant steel</li>
+<li>Leak-proof lid</li>
+<li>BPA-free and easy to clean</li>
+</ul></div>
+<div class="card cons"><h3>Cons</h3><ul>
+<li>Heavier than plastic bottles</li>
+<li>Not dishwasher safe</li>
+<li>Narrow mouth for large ice cubes</li>
+</ul></div>
+</div>
+</section>
+
+<section id="reviews" class="card">
+<h2>Customer reviews</h2>
+<div id="list"></div>
+<h3 style="margin-top:18px">Write a review</h3>
+<form id="form">
+<input id="name" placeholder="Your name" maxlength="40" required>
+<div class="rate" id="rate" role="radiogroup" aria-label="Rating"></div>
+<textarea id="text" rows="4" placeholder="Share your experience" maxlength="600" required></textarea>
+<button class="btn" type="submit">Post review</button>
+</form>
+<p class="note" id="msg"></p>
+</section>
+
+<section id="payment" class="card">
+<h2>Payment methods</h2>
+<div class="pay"><span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Bank transfer</span><span>PromptPay</span><span>Cash on delivery</span></div>
+<p class="note">Payments are confirmed by the seller after you place an order via the contact details below.</p>
+</section>
+
+<section id="contact" class="card">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:hello@example.com">hello@example.com</a><br>Phone: +66 00 000 0000<br>Hours: Mon–Sat, 9:00–18:00</p>
+</section>
+<footer>© 2026 Nimbus Store</footer>
+</main>
+
+<script>
+(function(){
+var SIZES=[{n:"350 ml",p:24,o:32,i:"Compact, fits a small bag."},{n:"500 ml",p:29,o:39,i:"Our most popular everyday size."},{n:"750 ml",p:35,o:46,i:"Great for the gym and long days."},{n:"1 L",p:42,o:55,i:"All-day hydration for trips."}];
+var SEED=[{name:"Mali",rating:5,text:"Ice was still there after a full day in the heat. Love it.",seed:1},{name:"Tom",rating:4,text:"Solid build and no leaks. A bit heavy but worth it.",seed:1},{name:"Aom",rating:5,text:"Looks great and easy to clean.",seed:1}];
+var KEY="nimbus-reviews",mine=[],rating=5,sel=1;
+try{mine=JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){mine=[]}
+function stars(n){return "★★★★★".slice(0,n)+"☆☆☆☆☆".slice(0,5-n)}
+function renderSizes(){var box=document.getElementById("sizes");box.textContent="";
+SIZES.forEach(function(s,i){var b=document.createElement("button");b.type="button";b.textContent=s.n;b.setAttribute("aria-pressed",i===sel);b.onclick=function(){sel=i;renderSizes()};box.appendChild(b)});
+var s=SIZES[sel];document.getElementById("price").textContent="$"+s.p+".00";document.getElementById("old").textContent="$"+s.o+".00";document.getElementById("sizeInfo").textContent=s.i}
+function renderReviews(){var all=mine.concat(SEED),list=document.getElementById("list");list.textContent="";
+all.forEach(function(r){var d=document.createElement("div");d.className="review";
+var n=document.createElement("b");n.textContent=r.name;
+var st=document.createElement("span");st.className="stars";st.textContent=stars(r.rating);
+var p=document.createElement("div");p.textContent=r.text;
+d.appendChild(n);d.appendChild(st);d.appendChild(p);list.appendChild(d)});
+var avg=all.reduce(function(a,r){return a+r.rating},0)/all.length;
+document.getElementById("topStars").textContent=stars(Math.round(avg));
+document.getElementById("topCount").textContent=avg.toFixed(1)+" ("+all.length+" reviews)"}
+function renderRate(){var box=document.getElementById("rate");box.textContent="";
+for(var i=1;i<=5;i++)(function(i){var b=document.createElement("button");b.type="button";b.textContent="★";b.className=i<=rating?"on":"";b.setAttribute("aria-label",i+" stars");b.onclick=function(){rating=i;renderRate()};box.appendChild(b)})(i)}
+document.getElementById("form").addEventListener("submit",function(e){e.preventDefault();
+var r={name:document.getElementById("name").value.trim(),rating:rating,text:document.getElementById("text").value.trim()};
+if(!r.name||!r.text)return;mine.unshift(r);
+var saved=true;try{localStorage.setItem(KEY,JSON.stringify(mine))}catch(x){saved=false}
+this.reset();rating=5;renderRate();renderReviews();
+document.getElementById("msg").textContent=saved?"Thanks! Your review has been posted.":"Thanks! Your review is shown for this visit only."});
+renderSizes();renderRate();renderReviews();
+})();
+</script>
+</body>
+</html>
